@@ -1,5 +1,35 @@
-Hi, I'm Sudarshan!
+<!DOCTYPE html>
 
-Welcome to my personal website.
+<html lang="en">
 
-Technology | Programming | Learning
+<head>
+
+<meta charset="UTF-8"> <meta name="viewport"
+
+content="width=device-width,
+
+initial-scale=1.0">
+
+<title>Sudarshan | My Website</title>
+
+<style>
+
+body {
+
+background: #0f172a;
+
+color: white;
+
+font-family: Arial, sans-serif;
+
+text-align: center
+
+padding: 100px 20px;
+
+}
+
+h1 {
+
+font-size: 48px
+
+color: #38bdf8;
