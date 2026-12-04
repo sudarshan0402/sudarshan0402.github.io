@@ -1,35 +1,72 @@
+
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8"> <meta name="viewport"
-
-content="width=device-width,
-
-initial-scale=1.0">
-
-<title>Sudarshan | My Website</title>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sudarshan | Portfolio</title>
 <style>
-
+* { box-sizing: border-box; }
 body {
-
-background: #0f172a;
-
-color: white;
-
-font-family: Arial, sans-serif;
-
-text-align: center
-
-padding: 100px 20px;
-
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    text-align: center;
 }
-
+header {
+    padding: 25px;
+    background: #1e293b;
+}
 h1 {
+    font-size: 42px;
+    color: #38bdf8;
+    margin-top: 100px;
+}
+p {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+section {
+    padding: 35px 20px;
+}
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+footer {
+    padding: 30px;
+    color: #94a3b8;
+}
+</style>
+</head>
+<body>
 
-font-size: 48px
+<header>
+    <h2>Sudarshan.</h2>
+</header>
 
-color: #38bdf8;
+<section>
+    <h1>Hi, I'm Sudarshan!</h1>
+    <p>Welcome to my personal website.</p>
+    <p>Technology | Programming | Learning</p>
+</section>
+
+<section>
+    <h2>About Me</h2>
+    <p>Hello! I'm Sudarshan. I love technology
+    and learning new things.</p>
+</section>
+
+<section>
+    <h2>My GitHub</h2>
+    <a href="https://github.com/Sudarshan0402">
+    Visit my GitHub Profile</a>
+</section>
+
+<footer>
+    © 2026 Sudarshan
+</footer>
+
+</body>
+</html>
